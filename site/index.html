@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legacy IoT Control - secure remote access for old industrial systems</title>
+<meta name="description" content="Secure remote access for industrial PCs and controllers on Windows XP, Windows 7 and old Linux: approved, encrypted and logged. Consulting from Poland for companies across the EU.">
+<link rel="canonical" href="https://legacyiotcontrol.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keep old industrial machines under secure remote control">
+<meta property="og:description" content="For industrial PCs and controllers that standard remote access tools are leaving behind.">
+<meta property="og:url" content="https://legacyiotcontrol.pages.dev/">
+<meta property="og:image" content="https://legacyiotcontrol.pages.dev/og.png">
+<meta name="theme-color" content="#0E3A43">
+<!-- Public Turnstile site key. Empty = the contact form stays switched off. See README, "Before launch". -->
+<meta name="turnstile-sitekey" content="">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Legacy IoT Control</a>
+    <nav aria-label="Main">
+      <a href="#compare">What still runs</a>
+      <a href="#how">How it works</a>
+      <a href="#start">Getting started</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Keep old industrial machines under secure remote control</h1>
+      <p class="lead">Your controllers still do their job. The remote access tools around them are moving on. Legacy IoT Control connects Windows XP, Windows 7 and old Linux machines through one guarded point: approved, encrypted and logged.</p>
+      <p class="actions"><a class="btn" href="#contact">Ask about your machines</a> <a class="btn ghost" href="#compare">See what still runs</a></p>
+    </div>
+
+    <div class="console" aria-label="Example of an access request">
+      <p class="console-cap">Example. Try it: you decide who gets in.</p>
+      <div class="request" id="request">
+        <p class="request-title">New location asks for access</p>
+        <dl>
+          <div><dt>Machine</dt><dd>Line 4 controller, Windows XP</dd></div>
+          <div><dt>From</dt><dd>Graz, Austria</dd></div>
+          <div><dt>Network</dt><dd>Mobile operator, first time seen</dd></div>
+        </dl>
+        <p class="request-actions">
+          <button type="button" data-decision="approve">Approve</button>
+          <button type="button" data-decision="refuse" class="quiet">Refuse</button>
+        </p>
+        <p class="request-result" role="status" hidden></p>
+      </div>
+      <ul class="fleet">
+        <li><span>Tube system controller</span><span class="os">Debian 6</span><span class="state on">Online</span></li>
+        <li><span>Line 4 controller</span><span class="os">Windows XP</span><span class="state on" id="line4">Online</span></li>
+        <li><span>Archive lift PC</span><span class="os">Windows 7</span><span class="state off">Offline</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="In daily use">
+  <div class="wrap facts-row">
+    <p><strong>95</strong> machines registered on the platform</p>
+    <p><strong>480</strong> remote sessions in 30 days</p>
+    <p><strong>2011</strong> release year of the oldest Linux it serves</p>
+    <p class="facts-note">Running platform, December 2026</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2>What still runs on an old machine</h2>
+    <p class="intro">Remote access vendors drop old systems on their own schedule. TeamViewer ended support for Windows 7 and 8.1 in April 2025, and in October 2026 began phasing out the last versions that run on Windows XP.</p>
+    <table class="matrix">
+      <thead><tr><th scope="col">Your machine</th><th scope="col">TeamViewer</th><th scope="col">AnyDesk</th><th scope="col">RustDesk</th><th scope="col" class="own">Legacy IoT Control</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Windows XP</th><td data-l="TeamViewer" class="no">Being phased out</td><td data-l="AnyDesk" class="part">Listed as supported</td><td data-l="RustDesk" class="no">No</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Windows 7 and 8.1</th><td data-l="TeamViewer" class="part">Frozen version only</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="part">Special build</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Linux of 2011 <small>Debian 6, 32-bit</small></th><td data-l="TeamViewer" class="no">No</td><td data-l="AnyDesk" class="no">No</td><td data-l="RustDesk" class="no">No</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Linux of 2015 <small>Debian 8, 64-bit</small></th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="part">Frozen version only</td><td data-l="RustDesk" class="part">Frozen version only</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Current Windows and Linux</th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="yes">Yes</td><td data-l="Legacy IoT Control" class="part">Use a standard tool</td></tr>
+      </tbody>
+    </table>
+    <p class="source">Checked December 2026 against vendor pages (<a href="https://www.teamviewer.com/en-us/global/support/knowledge-base/teamviewer-classic/installation/supported-operating-systems-for-teamviewer-classic/" rel="noopener">TeamViewer</a>, <a href="https://support.anydesk.com/docs/supported-operating-systems" rel="noopener">AnyDesk</a>) and, for Linux, against the programs themselves. "Frozen version" means an old release that no longer gets security fixes. For a fleet of modern computers the standard tools are a good choice. This is for the machines they leave behind.</p>
+  </div>
+</section>
+
+<section id="how" class="tint">
+  <div class="wrap">
+    <h2>One guarded door instead of many open ones</h2>
+    <ol class="path">
+      <li><span class="path-where">At your site</span><h3>The machine calls out</h3><p>It connects by itself. Nothing has to be opened in the network around it, and the control software stays untouched.</p></li>
+      <li class="gate"><span class="path-where">In the EU</span><h3>The control point decides</h3><p>It checks every connection, holds unknown ones until a person approves, and writes the log.</p></li>
+      <li><span class="path-where">At the service desk</span><h3>The technician works</h3><p>In a web browser on a computer, tablet or phone, with screen, keyboard and file transfer.</p></li>
+    </ol>
+
+    <div class="answers">
+      <div><h3>Who can connect?</h3><p>An unknown location is refused until a responsible person approves it.</p></div>
+      <div><h3>Is it the right machine?</h3><p>Every machine has its own number. If a different computer answers under it, an alarm is raised.</p></div>
+      <div><h3>Can anyone listen in?</h3><p>Connections can be encrypted even on systems too old to do it themselves. Any exception is allowed one by one and clearly marked.</p></div>
+      <div><h3>Can you prove what happened?</h3><p>Each session is logged: who, when, from where, for how long, and which files were copied.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>Made for machines that are too useful to replace</h2>
+      <p class="intro">A controller is often tied to the equipment around it. Replacing it early means replacing far more than a computer.</p>
+    </div>
+    <ul class="fits">
+      <li>Pneumatic tube and transport systems in hospitals</li>
+      <li>Production line and packaging PCs</li>
+      <li>Laboratory and measuring equipment</li>
+      <li>Building and access control stations</li>
+      <li>Banking and self-service equipment</li>
+      <li>Any industrial PC whose software needs its old system</li>
+    </ul>
+  </div>
+</section>
+
+<section class="limits">
+  <div class="wrap split">
+    <h2>What it does not do</h2>
+    <div>
+      <p>Remote control does not repair an outdated system. It does not stop an attack that comes from inside your own network, and it does not make a planned replacement unnecessary.</p>
+      <p>It gives you a controlled way in, a record of every session, and time to replace machines in the right order. That is why each machine is checked for known signs of an attack before it is connected, and gets its own password instead of the factory one.</p>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <h2>Start small, then decide</h2>
+    <ol class="steps">
+      <li><h3>Talk</h3><p>A short call about how many machines you have, how old they are and who services them.</p></li>
+      <li><h3>Check and connect</h3><p>10 to 20 machines at one or two sites, checked first and then connected.</p></li>
+      <li><h3>Use it for 90 days</h3><p>Normal service work, with every session logged.</p></li>
+      <li><h3>Decide on facts</h3><p>Extend it to the fleet, plan replacements, or stop.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap split">
+    <div>
+      <h2>Ask about your machines</h2>
+      <p>Tell us what is still running and what is making it hard to reach. A model name or a Windows version is enough to start.</p>
+      <p class="who"><strong>Stanislav Galchonkov</strong><br>Independent consultant, Poland<br>Working with companies across the EU</p>
+    </div>
+    <form id="contactForm" novalidate>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
+      <div class="field"><label for="email">Work e-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      <div class="field"><label for="company">Company <span>optional</span></label><input id="company" name="company" autocomplete="organization" maxlength="150"></div>
+      <div class="field"><label for="fleet">How many machines? <span>optional</span></label>
+        <select id="fleet" name="fleet"><option value="">Not sure yet</option><option value="1-10">1 to 10</option><option value="11-50">11 to 50</option><option value="51-200">51 to 200</option><option value="200+">More than 200</option></select></div>
+      <div class="field wide"><label for="message">What are you running?</label><textarea id="message" name="message" rows="5" maxlength="5000" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label>Leave empty<input name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+      <div class="wide" id="turnstile"></div>
+      <div class="wide send"><button class="btn" type="submit">Send message</button><p class="small">Used only to answer you. See the <a href="/privacy">privacy notice</a>.</p></div>
+      <p class="wide form-status" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© 2026 Stanislav Galchonkov</p>
+    <p><a href="/legal">Legal notice</a> <a href="/privacy">Privacy</a></p>
+    <p class="small">TeamViewer, AnyDesk, RustDesk, Windows and Debian are trademarks of their owners, named here only for comparison. No affiliation.</p>
+  </div>
+</footer>
+</body>
+</html>
