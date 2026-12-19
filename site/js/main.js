@@ -7,8 +7,8 @@ if (request) {
   const result = request.querySelector('.request-result');
   const machine = document.getElementById('line4');
   const RESULTS = {
-    approve: ['Approved. The technician is in, and your name is in the log.', 'In session', 'state busy'],
-    refuse: ['Refused. Nobody got in, and the attempt is in the log.', 'Online', 'state on'],
+    approve: ['Access approved. The decision is recorded in the log.', 'In session', 'state busy'],
+    refuse: ['Access refused. The attempt is recorded in the log.', 'Online', 'state on'],
   };
   const show = (text, state, cls) => {
     machine.textContent = state;
@@ -23,7 +23,7 @@ if (request) {
     show(...choice);
     const again = document.createElement('button');
     again.type = 'button';
-    again.textContent = 'Start over';
+    again.textContent = 'Reset example';
     again.addEventListener('click', () => {
       show('', 'Online', 'state on');
       actions.querySelector('button').focus();
@@ -64,7 +64,7 @@ if (form) {
   // Not set up yet: say so before anyone writes a message.
   if (!siteKey) {
     for (const el of form.elements) el.disabled = true;
-    say('The contact form opens soon.', true);
+    say('The contact form will be available soon.', true);
   }
 
   const ERRORS = {
@@ -101,12 +101,12 @@ if (form) {
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
         form.reset();
-        say('Thank you. Your message is on its way, and you will get an answer by e-mail.', true);
+        say('Thank you. Your message has been sent. We will reply by e-mail.', true);
       } else {
-        say(ERRORS[data.error] || 'The message was not sent. Please try again later.');
+        say(ERRORS[data.error] || 'Your message was not sent. Please try again later.');
       }
     } catch {
-      say('No connection. The message was not sent, please try again.');
+      say('Connection error. Your message was not sent. Please try again.');
     } finally {
       button.disabled = false;
       window.turnstile.reset(widget);

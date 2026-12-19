@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Legacy IoT Control - secure remote access for old industrial systems</title>
-<meta name="description" content="Secure remote access for industrial PCs and controllers on Windows XP, Windows 7 and old Linux: approved, encrypted and logged. Consulting from Poland for companies across the EU.">
+<title>Legacy IoT Control - secure remote access for legacy industrial systems</title>
+<meta name="description" content="Secure remote access for industrial PCs and controllers running Windows XP, Windows 7 and older Linux versions, with access approval, encryption and a full session log.">
 <link rel="canonical" href="https://legacyiotcontrol.pages.dev/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Keep old industrial machines under secure remote control">
-<meta property="og:description" content="For industrial PCs and controllers that standard remote access tools are leaving behind.">
+<meta property="og:title" content="Secure remote access for legacy industrial systems">
+<meta property="og:description" content="For industrial PCs and controllers that standard remote access tools no longer support.">
 <meta property="og:url" content="https://legacyiotcontrol.pages.dev/">
 <meta property="og:image" content="https://legacyiotcontrol.pages.dev/og.png">
 <meta name="theme-color" content="#0E3A43">
@@ -26,9 +26,10 @@
   <div class="wrap top-row">
     <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Legacy IoT Control</a>
     <nav aria-label="Main">
-      <a href="#compare">What still runs</a>
+      <a href="#compare">Comparison</a>
       <a href="#how">How it works</a>
       <a href="#start">Getting started</a>
+      <a href="#faq">FAQ</a>
       <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -38,19 +39,19 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Keep old industrial machines under secure remote control</h1>
-      <p class="lead">Your controllers still do their job. The remote access tools around them are moving on. Legacy IoT Control connects Windows XP, Windows 7 and old Linux machines through one guarded point: approved, encrypted and logged.</p>
-      <p class="actions"><a class="btn" href="#contact">Ask about your machines</a> <a class="btn ghost" href="#compare">See what still runs</a></p>
+      <h1>Secure remote access for legacy industrial systems</h1>
+      <p class="lead">Standard remote access tools are ending support for older operating systems, while the equipment stays in service for decades. Legacy IoT Control lets you maintain Windows XP, Windows 7 and older Linux machines remotely, with access approval, encryption and a full session log.</p>
+      <p class="actions"><a class="btn" href="#contact">Contact us</a> <a class="btn ghost" href="#compare">Compare support</a></p>
     </div>
 
     <div class="console" aria-label="Example of an access request">
-      <p class="console-cap">Example. Try it: you decide who gets in.</p>
+      <p class="console-cap">Interactive example</p>
       <div class="request" id="request">
-        <p class="request-title">New location asks for access</p>
+        <p class="request-title">Access request from a new location</p>
         <dl>
-          <div><dt>Machine</dt><dd>Line 4 controller, Windows XP</dd></div>
+          <div><dt>Machine</dt><dd>Production line controller, Windows XP</dd></div>
           <div><dt>From</dt><dd>Graz, Austria</dd></div>
-          <div><dt>Network</dt><dd>Mobile operator, first time seen</dd></div>
+          <div><dt>Network</dt><dd>Mobile network, not seen before</dd></div>
         </dl>
         <p class="request-actions">
           <button type="button" data-decision="approve">Approve</button>
@@ -59,55 +60,54 @@
         <p class="request-result" role="status" hidden></p>
       </div>
       <ul class="fleet">
-        <li><span>Tube system controller</span><span class="os">Debian 6</span><span class="state on">Online</span></li>
-        <li><span>Line 4 controller</span><span class="os">Windows XP</span><span class="state on" id="line4">Online</span></li>
-        <li><span>Archive lift PC</span><span class="os">Windows 7</span><span class="state off">Offline</span></li>
+        <li><span>Pneumatic tube controller</span><span class="os">Debian 6</span><span class="state on">Online</span></li>
+        <li><span>Production line controller</span><span class="os">Windows XP</span><span class="state on" id="line4">Online</span></li>
+        <li><span>Laboratory PC</span><span class="os">Windows 7</span><span class="state off">Offline</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="facts" aria-label="In daily use">
+<section class="facts" aria-label="Platform figures">
   <div class="wrap facts-row">
-    <p><strong>95</strong> machines registered on the platform</p>
-    <p><strong>480</strong> remote sessions in 30 days</p>
-    <p><strong>2011</strong> release year of the oldest Linux it serves</p>
-    <p class="facts-note">Running platform, December 2026</p>
+    <p><strong>95</strong> machines on the platform</p>
+    <p><strong>480</strong> remote sessions per month</p>
+    <p><strong>Windows XP</strong> and Debian 6: the oldest supported systems</p>
+    <p class="facts-note">As of December 2026</p>
   </div>
 </section>
 
 <section id="compare">
   <div class="wrap">
-    <h2>What still runs on an old machine</h2>
-    <p class="intro">Remote access vendors drop old systems on their own schedule. TeamViewer ended support for Windows 7 and 8.1 in April 2025, and in October 2026 began phasing out the last versions that run on Windows XP.</p>
+    <h2>Support for older operating systems</h2>
+    <p class="intro">Remote access vendors regularly end support for older systems. TeamViewer ended support for Windows 7 and 8.1 in April 2025, and in October 2026 began phasing out the last versions that run on Windows XP.</p>
     <table class="matrix">
-      <thead><tr><th scope="col">Your machine</th><th scope="col">TeamViewer</th><th scope="col">AnyDesk</th><th scope="col">RustDesk</th><th scope="col" class="own">Legacy IoT Control</th></tr></thead>
+      <thead><tr><th scope="col">Operating system</th><th scope="col">TeamViewer</th><th scope="col">AnyDesk</th><th scope="col">RustDesk</th><th scope="col" class="own">Legacy IoT Control</th></tr></thead>
       <tbody>
         <tr><th scope="row">Windows XP</th><td data-l="TeamViewer" class="no">Being phased out</td><td data-l="AnyDesk" class="part">Listed as supported</td><td data-l="RustDesk" class="no">No</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
-        <tr><th scope="row">Windows 7 and 8.1</th><td data-l="TeamViewer" class="part">Frozen version only</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="part">Special build</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
-        <tr><th scope="row">Linux of 2011 <small>Debian 6, 32-bit</small></th><td data-l="TeamViewer" class="no">No</td><td data-l="AnyDesk" class="no">No</td><td data-l="RustDesk" class="no">No</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
-        <tr><th scope="row">Linux of 2015 <small>Debian 8, 64-bit</small></th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="part">Frozen version only</td><td data-l="RustDesk" class="part">Frozen version only</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
-        <tr><th scope="row">Current Windows and Linux</th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="yes">Yes</td><td data-l="Legacy IoT Control" class="part">Use a standard tool</td></tr>
+        <tr><th scope="row">Windows 7 and 8.1</th><td data-l="TeamViewer" class="part">Outdated version only</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="part">Custom build only</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Debian 6 <small>Linux, 32-bit, released 2011</small></th><td data-l="TeamViewer" class="no">No</td><td data-l="AnyDesk" class="no">No</td><td data-l="RustDesk" class="no">No</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Debian 8 <small>Linux, 64-bit, released 2015</small></th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="part">Outdated version only</td><td data-l="RustDesk" class="part">Outdated version only</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
       </tbody>
     </table>
-    <p class="source">Checked December 2026 against vendor pages (<a href="https://www.teamviewer.com/en-us/global/support/knowledge-base/teamviewer-classic/installation/supported-operating-systems-for-teamviewer-classic/" rel="noopener">TeamViewer</a>, <a href="https://support.anydesk.com/docs/supported-operating-systems" rel="noopener">AnyDesk</a>) and, for Linux, against the programs themselves. "Frozen version" means an old release that no longer gets security fixes. For a fleet of modern computers the standard tools are a good choice. This is for the machines they leave behind.</p>
+    <p class="source">Checked in December 2026 against vendor documentation (<a href="https://www.teamviewer.com/en-us/global/support/knowledge-base/teamviewer-classic/installation/supported-operating-systems-for-teamviewer-classic/" rel="noopener">TeamViewer</a>, <a href="https://support.anydesk.com/docs/supported-operating-systems" rel="noopener">AnyDesk</a>) and, for Linux, by our own compatibility checks. "Outdated version only" means an older release that no longer receives security updates. For current operating systems, standard tools remain a good choice.</p>
   </div>
 </section>
 
 <section id="how" class="tint">
   <div class="wrap">
-    <h2>One guarded door instead of many open ones</h2>
+    <h2>How it works</h2>
     <ol class="path">
-      <li><span class="path-where">At your site</span><h3>The machine calls out</h3><p>It connects by itself. Nothing has to be opened in the network around it, and the control software stays untouched.</p></li>
-      <li class="gate"><span class="path-where">In the EU</span><h3>The control point decides</h3><p>It checks every connection, holds unknown ones until a person approves, and writes the log.</p></li>
-      <li><span class="path-where">At the service desk</span><h3>The technician works</h3><p>In a web browser on a computer, tablet or phone, with screen, keyboard and file transfer.</p></li>
+      <li><span class="path-where">At your site</span><h3>Machine</h3><p>Opens an outgoing connection to the platform. No incoming ports are needed, and the existing control software is not changed.</p></li>
+      <li class="gate"><span class="path-where">Hosted in the EU</span><h3>Access platform</h3><p>Checks every connection, blocks unknown locations until they are approved, and logs each session.</p></li>
+      <li><span class="path-where">At the service desk</span><h3>Technician</h3><p>Works in a web browser on a computer, tablet or phone, with screen control and file transfer.</p></li>
     </ol>
 
     <div class="answers">
-      <div><h3>Who can connect?</h3><p>An unknown location is refused until a responsible person approves it.</p></div>
-      <div><h3>Is it the right machine?</h3><p>Every machine has its own number. If a different computer answers under it, an alarm is raised.</p></div>
-      <div><h3>Can anyone listen in?</h3><p>Connections can be encrypted even on systems too old to do it themselves. Any exception is allowed one by one and clearly marked.</p></div>
-      <div><h3>Can you prove what happened?</h3><p>Each session is logged: who, when, from where, for how long, and which files were copied.</p></div>
+      <div><h3>Access approval</h3><p>Connections from an unknown location are refused until an authorized person approves them.</p></div>
+      <div><h3>Machine identification</h3><p>Each machine has its own ID. An alert is raised if a different computer connects under that ID.</p></div>
+      <div><h3>Encryption</h3><p>Modern encryption is available even on systems that do not support it themselves. Unencrypted connections must be allowed for each machine and are clearly marked.</p></div>
+      <div><h3>Session log</h3><p>The log shows who connected, when, from where and for how long, and which files were transferred.</p></div>
     </div>
   </div>
 </section>
@@ -115,59 +115,72 @@
 <section>
   <div class="wrap split">
     <div>
-      <h2>Made for machines that are too useful to replace</h2>
-      <p class="intro">A controller is often tied to the equipment around it. Replacing it early means replacing far more than a computer.</p>
+      <h2>Typical equipment</h2>
+      <p class="intro">Industrial equipment often depends on software that runs only on its original operating system, so upgrading or replacing the computer alone is rarely practical.</p>
     </div>
     <ul class="fits">
-      <li>Pneumatic tube and transport systems in hospitals</li>
-      <li>Production line and packaging PCs</li>
-      <li>Laboratory and measuring equipment</li>
-      <li>Building and access control stations</li>
+      <li>Hospital pneumatic tube systems</li>
+      <li>Production and packaging lines</li>
+      <li>Laboratory and measuring instruments</li>
+      <li>Building management and access control</li>
       <li>Banking and self-service equipment</li>
-      <li>Any industrial PC whose software needs its old system</li>
     </ul>
   </div>
 </section>
 
 <section class="limits">
   <div class="wrap split">
-    <h2>What it does not do</h2>
+    <h2>Security limitations</h2>
     <div>
-      <p>Remote control does not repair an outdated system. It does not stop an attack that comes from inside your own network, and it does not make a planned replacement unnecessary.</p>
-      <p>It gives you a controlled way in, a record of every session, and time to replace machines in the right order. That is why each machine is checked for known signs of an attack before it is connected, and gets its own password instead of the factory one.</p>
+      <p>Secure remote access does not fix vulnerabilities in an outdated operating system or protect it from attacks inside the local network. Planned replacement is still recommended.</p>
+      <p>To reduce the risk, each machine is checked for signs of compromise before it is connected, and default passwords are replaced with unique ones.</p>
     </div>
   </div>
 </section>
 
 <section id="start">
   <div class="wrap">
-    <h2>Start small, then decide</h2>
+    <h2>Getting started</h2>
     <ol class="steps">
-      <li><h3>Talk</h3><p>A short call about how many machines you have, how old they are and who services them.</p></li>
-      <li><h3>Check and connect</h3><p>10 to 20 machines at one or two sites, checked first and then connected.</p></li>
-      <li><h3>Use it for 90 days</h3><p>Normal service work, with every session logged.</p></li>
-      <li><h3>Decide on facts</h3><p>Extend it to the fleet, plan replacements, or stop.</p></li>
+      <li><h3>Introductory call</h3><p>We discuss your equipment, operating systems and service process.</p></li>
+      <li><h3>Assessment and setup</h3><p>We check and connect 10 to 20 machines at one or two sites.</p></li>
+      <li><h3>90-day pilot</h3><p>Your team uses the platform for regular maintenance.</p></li>
+      <li><h3>Review and rollout</h3><p>We review the results together and agree on the next steps.</p></li>
     </ol>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="faq" class="tint">
+  <div class="wrap split">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>Which operating systems are supported?</summary><p>Windows XP, Windows 7 and 8.1, and Linux from Debian 6 onward. Other systems can be checked on request.</p></details>
+      <details><summary>What is installed on the machine?</summary><p>A small remote access program based on open-source software. No additional hardware is needed.</p></details>
+      <details><summary>Do we need to change our firewall?</summary><p>No incoming ports are opened. The machine only needs permission to make an outgoing connection to the platform.</p></details>
+      <details><summary>Where is the platform hosted?</summary><p>In a Microsoft Azure data center in Poland.</p></details>
+      <details><summary>What happens if the connection is lost?</summary><p>The equipment keeps working as usual. Only remote access is unavailable until the connection is restored.</p></details>
+      <details><summary>How much does it cost?</summary><p>The price depends on the number of machines, their operating systems and the support you need. You receive a written quote after the introductory call.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
   <div class="wrap split">
     <div>
-      <h2>Ask about your machines</h2>
-      <p>Tell us what is still running and what is making it hard to reach. A model name or a Windows version is enough to start.</p>
-      <p class="who"><strong>Stanislav Galchonkov</strong><br>Independent consultant, Poland<br>Working with companies across the EU</p>
+      <h2>Contact</h2>
+      <p>Describe your equipment and the operating systems it runs, and we will tell you whether it can be connected.</p>
+      <p class="who"><strong>Stanislav Galchonkov</strong><br>Independent consultant, Poland</p>
     </div>
     <form id="contactForm" novalidate>
       <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
       <div class="field"><label for="email">Work e-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
       <div class="field"><label for="company">Company <span>optional</span></label><input id="company" name="company" autocomplete="organization" maxlength="150"></div>
-      <div class="field"><label for="fleet">How many machines? <span>optional</span></label>
-        <select id="fleet" name="fleet"><option value="">Not sure yet</option><option value="1-10">1 to 10</option><option value="11-50">11 to 50</option><option value="51-200">51 to 200</option><option value="200+">More than 200</option></select></div>
-      <div class="field wide"><label for="message">What are you running?</label><textarea id="message" name="message" rows="5" maxlength="5000" required></textarea></div>
+      <div class="field"><label for="fleet">Number of machines <span>optional</span></label>
+        <select id="fleet" name="fleet"><option value="">Not specified</option><option value="1-10">1 to 10</option><option value="11-50">11 to 50</option><option value="51-200">51 to 200</option><option value="200+">More than 200</option></select></div>
+      <div class="field wide"><label for="message">Message</label><textarea id="message" name="message" rows="5" maxlength="5000" required></textarea></div>
       <div class="hp" aria-hidden="true"><label>Leave empty<input name="botcheck" tabindex="-1" autocomplete="off"></label></div>
       <div class="wide" id="turnstile"></div>
-      <div class="wide send"><button class="btn" type="submit">Send message</button><p class="small">Used only to answer you. See the <a href="/privacy">privacy notice</a>.</p></div>
+      <div class="wide send"><button class="btn" type="submit">Send message</button><p class="small">Your data is used only to respond to your inquiry. See the <a href="/privacy">privacy policy</a>.</p></div>
       <p class="wide form-status" role="status" hidden></p>
     </form>
   </div>
@@ -177,8 +190,8 @@
 <footer>
   <div class="wrap foot">
     <p>© 2026 Stanislav Galchonkov</p>
-    <p><a href="/legal">Legal notice</a> <a href="/privacy">Privacy</a></p>
-    <p class="small">TeamViewer, AnyDesk, RustDesk, Windows and Debian are trademarks of their owners, named here only for comparison. No affiliation.</p>
+    <p><a href="/legal">Legal notice</a> <a href="/privacy">Privacy policy</a></p>
+    <p class="small">All product names and trademarks belong to their respective owners. Legacy IoT Control is not affiliated with them.</p>
   </div>
 </footer>
 </body>
