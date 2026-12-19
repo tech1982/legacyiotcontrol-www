@@ -137,7 +137,7 @@ input:disabled,select:disabled,textarea:disabled{background:#F3F6F6;border-color
 .hp{position:absolute;left:-9999px}
 .send{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .send p{margin:0}
-#turnstile:empty{display:none}
+#bot-check:empty{display:none}
 .form-status{margin:0;font-weight:600}
 .form-status.bad{color:var(--orange)}.form-status.good{color:var(--green)}
 

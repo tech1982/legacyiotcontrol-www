@@ -16,18 +16,20 @@ if (form) {
   };
 
   // The bot check comes from Cloudflare, so load it only when someone starts to write.
+  // No element may have the id "turnstile": browsers expose ids as window variables, and
+  // that one would hide Cloudflare's own window.turnstile.
   const loadTurnstile = () => {
     if (loading || !siteKey) return;
     loading = true;
     window.onTurnstileReady = () => {
-      widget = window.turnstile.render('#turnstile', { sitekey: siteKey });
+      widget = window.turnstile.render('#bot-check', { sitekey: siteKey });
     };
     const s = document.createElement('script');
     s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileReady';
     s.onerror = () => { loading = false; say('The bot check did not load. Check your connection or ad blocker, then try again.'); };
     document.head.append(s);
   };
-  form.addEventListener('focusin', loadTurnstile, { once: true });
+  for (const ev of ['focusin', 'pointerdown', 'input']) form.addEventListener(ev, loadTurnstile);
 
   // Not set up yet: say so before anyone writes a message.
   if (!siteKey) {
