@@ -61,6 +61,12 @@ if (form) {
   };
   form.addEventListener('focusin', loadTurnstile, { once: true });
 
+  // Not set up yet: say so before anyone writes a message.
+  if (!siteKey) {
+    for (const el of form.elements) el.disabled = true;
+    say('The contact form opens soon.', true);
+  }
+
   const ERRORS = {
     missing_fields: 'Please fill in your name, e-mail and message.',
     invalid_fields: 'Please check the e-mail address.',
@@ -80,7 +86,7 @@ if (form) {
       say(first.type === 'email' && first.value.trim() ? ERRORS.invalid_fields : ERRORS.missing_fields);
       return;
     }
-    if (!siteKey) { say('This form is not switched on yet.'); return; }
+    if (!siteKey) return;
     const turnstileToken = widget === null ? '' : window.turnstile.getResponse(widget);
     if (!turnstileToken) { loadTurnstile(); say('Please wait for the bot check to finish, then send again.'); return; }
 

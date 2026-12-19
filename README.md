@@ -41,9 +41,9 @@ repository once (Workers & Pages > Create > Pages > Connect to Git):
 
 After that every push to `main` publishes the site.
 
-## Before launch
+## Still to do
 
-- [ ] `site/legal.html`: fill in every yellow `TO FILL` value
+- [ ] `site/legal.html`: add the business details listed in its `TO FILL` comment
 - [ ] Create a Turnstile widget for `legacyiotcontrol.pages.dev` and put its public site key into the
       `turnstile-sitekey` line of `site/index.html`. While it is empty the form stays switched off.
 - [ ] Set `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_EMAIL` and `TURNSTILE_SECRET_KEY` on the Pages
