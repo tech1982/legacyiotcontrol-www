@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legacy IoT Control - secure remote access for legacy industrial systems</title>
-<meta name="description" content="Secure remote access for industrial PCs and controllers running Windows XP, Windows 7 and older Linux versions, with access approval, encryption and a full session log.">
+<meta name="description" content="Secure remote access for industrial PCs and controllers running Windows XP, Windows 7 and older Linux versions, without opening them to the internet. Access approval, encryption and a full session log.">
 <link rel="canonical" href="https://legacyiotcontrol.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Secure remote access for legacy industrial systems">
@@ -40,7 +40,7 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Secure remote access for legacy industrial systems</h1>
-      <p class="lead">Standard remote access tools are ending support for older operating systems, while the equipment stays in service for decades. Legacy IoT Control lets you maintain Windows XP, Windows 7 and older Linux machines remotely, with access approval, encryption and a full session log.</p>
+      <p class="lead">Standard remote access tools are ending support for older operating systems, while the equipment stays in service for decades. Legacy IoT Control lets you maintain Windows XP, Windows 7 and older Linux machines remotely without opening them to the internet. Access is approved, and every session is logged.</p>
       <p class="actions"><a class="btn" href="#contact">Contact us</a> <a class="btn ghost" href="#compare">Compare support</a></p>
     </div>
 
@@ -97,20 +97,45 @@
 <section id="how" class="tint">
   <div class="wrap">
     <h2>How it works</h2>
-    <p class="intro">Legacy IoT Control uses established open-source VNC software for remote control: UltraVNC on Windows and x11vnc on Linux. Some industrial systems already include it. Our platform adds the central management that VNC does not provide.</p>
+    <p class="intro">The connection works in the reverse direction. Each machine opens an outgoing connection to our platform, and the technician joins the session there. Your machines never have to accept connections from the internet, so no open ports, port forwarding or VPN are needed.</p>
     <ol class="path">
-      <li><span class="path-where">At your site</span><h3>Machine</h3><p>The VNC software opens an outgoing connection to the platform. No incoming ports are needed, and the existing control software is not changed.</p></li>
+      <li><span class="path-where">At your site</span><h3>Machine</h3><p>Opens an outgoing connection to the platform. The firewall stays closed for incoming connections, and the control software is not changed.</p></li>
       <li class="gate"><span class="path-where">Hosted in the EU</span><h3>Access platform</h3><p>Checks every connection, blocks unknown locations until they are approved, and logs each session.</p></li>
       <li><span class="path-where">At the service desk</span><h3>Technician</h3><p>Works in a web browser on a computer, tablet or phone, with screen control and file transfer.</p></li>
     </ol>
 
-    <h3 class="adds">What the platform adds to VNC</h3>
+    <h3 class="adds">Compared with ordinary VNC</h3>
+    <table class="versus">
+      <thead><tr><td></td><th scope="col">Ordinary VNC</th><th scope="col" class="own">Legacy IoT Control</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Connection</th><td data-l="Ordinary VNC">The machine waits for incoming connections</td><td data-l="Legacy IoT Control" class="own">The machine connects out to the platform</td></tr>
+        <tr><th scope="row">Firewall</th><td data-l="Ordinary VNC">Open port, port forwarding or VPN</td><td data-l="Legacy IoT Control" class="own">No incoming ports</td></tr>
+        <tr><th scope="row">Access control</th><td data-l="Ordinary VNC">Usually one shared password</td><td data-l="Legacy IoT Control" class="own">Approval of new locations and an ID for each machine</td></tr>
+        <tr><th scope="row">Session log</th><td data-l="Ordinary VNC">No central log</td><td data-l="Legacy IoT Control" class="own">Who, when, from where and for how long</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="adds">Security features</h3>
     <div class="answers">
       <div><h4>Access approval</h4><p>Connections from an unknown location are refused until an authorized person approves them.</p></div>
       <div><h4>Machine identification</h4><p>Each machine has its own ID. An alert is raised if a different computer connects under that ID.</p></div>
       <div><h4>Encryption</h4><p>Modern encryption is available even on systems that do not support it themselves. Unencrypted connections must be allowed for each machine and are clearly marked.</p></div>
       <div><h4>Session log</h4><p>The log shows who connected, when, from where and for how long, and which files were transferred.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="interface">
+  <div class="wrap">
+    <h2>Interface</h2>
+    <p class="intro">The platform runs in a web browser on a computer, tablet or phone.</p>
+    <div class="shots">
+      <figure class="big"><a href="/img/machines.webp"><img src="/img/machines.webp" width="1600" height="990" loading="lazy" alt="List of machines grouped in folders for banks, hospitals and production, with online, offline and in-session status"></a><figcaption>All machines with their status and active sessions</figcaption></figure>
+      <figure class="small"><a href="/img/phone.webp"><img src="/img/phone.webp" width="780" height="1280" loading="lazy" alt="The machine list on a phone with Connect buttons"></a><figcaption>The same list on a phone</figcaption></figure>
+      <figure class="big"><a href="/img/session.webp"><img src="/img/session.webp" width="1600" height="1107" loading="lazy" alt="A remote session with a control screen in the web browser"></a><figcaption>Remote session in the browser</figcaption></figure>
+      <figure class="small"><a href="/img/approval.webp"><img src="/img/approval.webp" width="860" height="412" loading="lazy" alt="Access request from a new location with Approve and Deny buttons"></a><figcaption>Approving a connection from a new location</figcaption></figure>
+    </div>
+    <p class="source">Screenshots of the platform with example data.</p>
   </div>
 </section>
 
@@ -157,8 +182,8 @@
     <h2>Frequently asked questions</h2>
     <div class="faq">
       <details><summary>Which operating systems are supported?</summary><p>Windows XP, Windows 7 and 8.1, and Linux from Debian 6 onward. Other systems can be checked on request.</p></details>
-      <details><summary>What is installed on the machine?</summary><p>VNC software: UltraVNC on Windows or x11vnc on Linux. If it is already installed, it can often be used as is. For modern encryption on Windows and the oldest Linux systems, we supply an updated version. No additional hardware is needed.</p></details>
-      <details><summary>Why not use VNC on its own?</summary><p>VNC provides remote control, but no access approval, machine identification or central session log, and it often requires an open incoming port. The platform adds these functions and works with outgoing connections only.</p></details>
+      <details><summary>What is installed on the machine?</summary><p>Open-source screen sharing software: UltraVNC on Windows or x11vnc on Linux. If it is already installed, it can often be used as is. The connection, access approval and logging are handled by our own platform. For modern encryption on Windows and the oldest Linux systems, we supply an updated version. No additional hardware is needed.</p></details>
+      <details><summary>Why not use VNC on its own?</summary><p>Ordinary VNC waits for incoming connections, so the machine has to be reachable from outside through an open port or a VPN. It also has no access approval, machine identification or central session log. Our platform reverses the connection and adds these functions.</p></details>
       <details><summary>Do we need to change our firewall?</summary><p>No incoming ports are opened. The machine only needs permission to make an outgoing connection to the platform.</p></details>
       <details><summary>Where is the platform hosted?</summary><p>In a Microsoft Azure data center in Poland.</p></details>
       <details><summary>What happens if the connection is lost?</summary><p>The equipment keeps working as usual. Only remote access is unavailable until the connection is restored.</p></details>
