@@ -41,16 +41,14 @@ Project settings:
 
 After that every push to `main` publishes the site.
 
-## Still to do
+## Contact form
 
-- [ ] `site/legal.html`: add the contact e-mail (see its `TO FILL` comment). The business address is left out
-      on purpose (owner's decision, 2026-12-19)
-- [ ] Create a Turnstile widget for `legacyiotcontrol.pages.dev` and put its public site key into the
-      `turnstile-sitekey` line of `site/index.html`. While it is empty the form stays switched off.
-- [ ] Set `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_EMAIL` and `TURNSTILE_SECRET_KEY` on the Pages
-      project (the list is at the top of `functions/api/contact.js`), then redeploy
-- [ ] Send one real message through the form
-- [ ] Read the figures and the comparison table again: both carry a date
+On since 2026-12-19. The page loads a Turnstile widget (its public site key is in `site/index.html`), and
+`functions/api/contact.js` checks it and sends the message through Resend. The four settings listed
+at the top of that file live on the Pages project, never in git. A changed setting applies only
+after the next deployment.
+
+The business address is left off `site/legal.html` on purpose (owner's decision, 2026-12-19).
 
 ## With a custom domain later
 
