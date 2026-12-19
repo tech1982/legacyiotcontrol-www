@@ -148,7 +148,7 @@
     <h2>Who it is for</h2>
     <div class="who-for">
       <div><h3>Equipment manufacturers</h3><p>Support the older generations your customers still use, next to your current products.</p></div>
-      <div><h3>Service partners</h3><p>Maintain equipment at many customer sites from one place.</p></div>
+      <div><h3>Service providers and integrators</h3><p>Maintain equipment at many customer sites from one place, without asking each customer to redesign its network.</p></div>
       <div><h3>Operators</h3><p>Control which suppliers can access your equipment, and see what was done.</p></div>
     </div>
   </div>
@@ -157,12 +157,14 @@
 <section class="after">
   <div class="wrap split">
     <div>
-      <h2>Typical equipment</h2>
+      <h2>Typical equipment and industries</h2>
       <p class="intro">Industrial equipment often depends on software that runs only on its original operating system, so upgrading or replacing the computer alone is rarely practical.</p>
+      <p class="intro">Legacy systems are common in manufacturing, energy and utilities, water and wastewater, pharmaceuticals, food production, transport and logistics, and healthcare.</p>
     </div>
     <ul class="fits">
       <li>Hospital pneumatic tube systems</li>
       <li>Production and packaging lines</li>
+      <li>HMI panels and industrial PCs</li>
       <li>Laboratory and measuring instruments</li>
       <li>Building management and access control</li>
       <li>Banking and self-service equipment</li>
@@ -174,7 +176,7 @@
   <div class="wrap split">
     <h2>Security limitations</h2>
     <div>
-      <p>Secure remote access does not fix vulnerabilities in an outdated operating system or protect it from attacks inside the local network. Planned replacement is still recommended.</p>
+      <p>Remote access is one part of security, not a replacement for it. It does not fix vulnerabilities in an outdated operating system or protect it from attacks inside the local network. Legacy machines should still be separated from office and other networks, as described in IEC 62443, and replaced when possible.</p>
       <p>To reduce the risk, each machine is checked for signs of compromise before it is connected, and default passwords are replaced with unique ones.</p>
     </div>
   </div>
@@ -185,7 +187,7 @@
     <h2>Getting started</h2>
     <ol class="steps">
       <li><h3>Introductory call</h3><p>We discuss your equipment, operating systems and service process.</p></li>
-      <li><h3>Assessment and setup</h3><p>We check and connect 10 to 20 machines at one or two sites.</p></li>
+      <li><h3>Assessment and setup</h3><p>We review where the machines are in your network and who needs access, then check and connect 10 to 20 of them.</p></li>
       <li><h3>90-day pilot</h3><p>Your team uses the platform for regular maintenance.</p></li>
       <li><h3>Review and rollout</h3><p>We review the results together and agree on the next steps.</p></li>
     </ol>
@@ -200,6 +202,8 @@
       <details><summary>What is installed on the machine?</summary><p>Open-source screen sharing software: UltraVNC on Windows or x11vnc on Linux. If it is already installed, it can often be used as is. The connection, access approval and logging are handled by our own platform. For modern encryption on Windows and the oldest Linux systems, we supply an updated version. No additional hardware is needed.</p></details>
       <details><summary>Why not use VNC on its own?</summary><p>Ordinary VNC waits for incoming connections, so the machine has to be reachable from outside through an open port or a VPN. It also has no access approval, machine identification or central session log. Our platform reverses the connection and adds these functions.</p></details>
       <details><summary>Do we need to change our firewall?</summary><p>No incoming ports are opened. The machine only needs permission to make an outgoing connection to the platform.</p></details>
+      <details><summary>Is remote access enough to protect an old system?</summary><p>No. It controls who can connect and keeps the machine closed to the internet. Network separation, unique passwords, backups and a replacement plan are still needed.</p></details>
+      <details><summary>Can access be limited to maintenance windows?</summary><p>Yes. The connection software can be started only when maintenance is planned and stopped afterward, so there is no permanent connection.</p></details>
       <details><summary>Where is the platform hosted?</summary><p>In a Microsoft Azure data center in Poland.</p></details>
       <details><summary>What happens if the connection is lost?</summary><p>The equipment keeps working as usual. Only remote access is unavailable until the connection is restored.</p></details>
       <details><summary>How much does it cost?</summary><p>The price depends on the number of machines, their operating systems and the support you need. You receive a written quote after the introductory call.</p></details>
