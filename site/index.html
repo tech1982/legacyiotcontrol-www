@@ -97,17 +97,19 @@
 <section id="how" class="tint">
   <div class="wrap">
     <h2>How it works</h2>
+    <p class="intro">Legacy IoT Control uses established open-source VNC software for remote control: UltraVNC on Windows and x11vnc on Linux. Some industrial systems already include it. Our platform adds the central management that VNC does not provide.</p>
     <ol class="path">
-      <li><span class="path-where">At your site</span><h3>Machine</h3><p>Opens an outgoing connection to the platform. No incoming ports are needed, and the existing control software is not changed.</p></li>
+      <li><span class="path-where">At your site</span><h3>Machine</h3><p>The VNC software opens an outgoing connection to the platform. No incoming ports are needed, and the existing control software is not changed.</p></li>
       <li class="gate"><span class="path-where">Hosted in the EU</span><h3>Access platform</h3><p>Checks every connection, blocks unknown locations until they are approved, and logs each session.</p></li>
       <li><span class="path-where">At the service desk</span><h3>Technician</h3><p>Works in a web browser on a computer, tablet or phone, with screen control and file transfer.</p></li>
     </ol>
 
+    <h3 class="adds">What the platform adds to VNC</h3>
     <div class="answers">
-      <div><h3>Access approval</h3><p>Connections from an unknown location are refused until an authorized person approves them.</p></div>
-      <div><h3>Machine identification</h3><p>Each machine has its own ID. An alert is raised if a different computer connects under that ID.</p></div>
-      <div><h3>Encryption</h3><p>Modern encryption is available even on systems that do not support it themselves. Unencrypted connections must be allowed for each machine and are clearly marked.</p></div>
-      <div><h3>Session log</h3><p>The log shows who connected, when, from where and for how long, and which files were transferred.</p></div>
+      <div><h4>Access approval</h4><p>Connections from an unknown location are refused until an authorized person approves them.</p></div>
+      <div><h4>Machine identification</h4><p>Each machine has its own ID. An alert is raised if a different computer connects under that ID.</p></div>
+      <div><h4>Encryption</h4><p>Modern encryption is available even on systems that do not support it themselves. Unencrypted connections must be allowed for each machine and are clearly marked.</p></div>
+      <div><h4>Session log</h4><p>The log shows who connected, when, from where and for how long, and which files were transferred.</p></div>
     </div>
   </div>
 </section>
@@ -155,7 +157,8 @@
     <h2>Frequently asked questions</h2>
     <div class="faq">
       <details><summary>Which operating systems are supported?</summary><p>Windows XP, Windows 7 and 8.1, and Linux from Debian 6 onward. Other systems can be checked on request.</p></details>
-      <details><summary>What is installed on the machine?</summary><p>A small remote access program based on open-source software. No additional hardware is needed.</p></details>
+      <details><summary>What is installed on the machine?</summary><p>VNC software: UltraVNC on Windows or x11vnc on Linux. If it is already installed, it can often be used as is. For modern encryption on Windows and the oldest Linux systems, we supply an updated version. No additional hardware is needed.</p></details>
+      <details><summary>Why not use VNC on its own?</summary><p>VNC provides remote control, but no access approval, machine identification or central session log, and it often requires an open incoming port. The platform adds these functions and works with outgoing connections only.</p></details>
       <details><summary>Do we need to change our firewall?</summary><p>No incoming ports are opened. The machine only needs permission to make an outgoing connection to the platform.</p></details>
       <details><summary>Where is the platform hosted?</summary><p>In a Microsoft Azure data center in Poland.</p></details>
       <details><summary>What happens if the connection is lost?</summary><p>The equipment keeps working as usual. Only remote access is unavailable until the connection is restored.</p></details>

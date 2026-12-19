@@ -10,11 +10,13 @@ html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100
 body{margin:0;font:400 1.0625rem/1.6 "Plex Sans",system-ui,sans-serif;color:var(--ink);background:#fff}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 section{padding:88px 0}
-h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}
+h1,h2,h3,h4{line-height:1.15;margin:0;text-wrap:balance}
 h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:700;letter-spacing:-.02em}
 h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:700;letter-spacing:-.015em;max-width:20ch}
 #compare h2,#how h2,#start h2{max-width:none}
 h3{font-size:1.2rem;font-weight:600}
+h4{font-size:1.1rem;font-weight:600}
+.adds{font-size:1.5rem;margin-top:60px}
 p{margin:0 0 1em;text-wrap:pretty}
 a{color:var(--teal)}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:3px}
@@ -90,7 +92,7 @@ dt{color:var(--mute)}dd{margin:0}
 .path li:not(.gate):after{content:"";position:absolute;top:50%;width:30px;height:16px;margin-top:-8px;background:var(--orange);clip-path:polygon(0 40%,62% 40%,62% 0,100% 50%,62% 100%,62% 60%,0 60%)}
 .path li:first-child:after{right:-41px}
 .path li:last-child:after{left:-41px;transform:scaleX(-1)}
-.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 52px;margin-top:56px}
+.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 52px;margin-top:26px}
 .answers p{margin:8px 0 0;max-width:52ch}
 
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:64px}
