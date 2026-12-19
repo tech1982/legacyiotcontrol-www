@@ -43,7 +43,8 @@ After that every push to `main` publishes the site.
 
 ## Still to do
 
-- [ ] `site/legal.html`: add the business address and contact e-mail (see its `TO FILL` comment)
+- [ ] `site/legal.html`: add the contact e-mail (see its `TO FILL` comment). The business address is left out
+      on purpose (owner's decision, 2026-12-19)
 - [ ] Create a Turnstile widget for `legacyiotcontrol.pages.dev` and put its public site key into the
       `turnstile-sitekey` line of `site/index.html`. While it is empty the form stays switched off.
 - [ ] Set `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_EMAIL` and `TURNSTILE_SECRET_KEY` on the Pages
