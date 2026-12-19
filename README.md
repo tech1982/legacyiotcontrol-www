@@ -29,8 +29,8 @@ Locally, `/legal` and `/privacy` need their `.html` ending; Cloudflare Pages ser
 
 ## Hosting (free)
 
-Cloudflare Pages, free plan, with the free address `legacyiotcontrol.pages.dev`. Connect this
-repository once (Workers & Pages > Create > Pages > Connect to Git):
+Live since 2026-12-19 at <https://legacyiotcontrol.pages.dev> on Cloudflare Pages, free plan.
+Project settings:
 
 | Setting | Value |
 |---|---|
@@ -43,7 +43,7 @@ After that every push to `main` publishes the site.
 
 ## Still to do
 
-- [ ] `site/legal.html`: add the business details listed in its `TO FILL` comment
+- [ ] `site/legal.html`: add the business address and contact e-mail (see its `TO FILL` comment)
 - [ ] Create a Turnstile widget for `legacyiotcontrol.pages.dev` and put its public site key into the
       `turnstile-sitekey` line of `site/index.html`. While it is empty the form stays switched off.
 - [ ] Set `RESEND_API_KEY`, `CONTACT_FROM`, `CONTACT_EMAIL` and `TURNSTILE_SECRET_KEY` on the Pages
