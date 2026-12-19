@@ -26,8 +26,9 @@
   <div class="wrap top-row">
     <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Legacy IoT Control</a>
     <nav aria-label="Main">
-      <a href="#compare">Comparison</a>
+      <a href="#compare">Why now</a>
       <a href="#how">How it works</a>
+      <a href="#interface">Interface</a>
       <a href="#start">Getting started</a>
       <a href="#faq">FAQ</a>
       <a class="nav-cta" href="#contact">Contact</a>
@@ -41,30 +42,10 @@
     <div>
       <h1>Secure remote access for legacy industrial systems</h1>
       <p class="lead">Standard remote access tools are ending support for older operating systems, while the equipment stays in service for decades. Legacy IoT Control lets you maintain Windows XP, Windows 7 and older Linux machines remotely without opening them to the internet. Access is approved, and every session is logged.</p>
-      <p class="actions"><a class="btn" href="#contact">Contact us</a> <a class="btn ghost" href="#compare">Compare support</a></p>
+      <p class="actions"><a class="btn" href="#contact">Contact us</a> <a class="btn ghost" href="#how">See how it works</a></p>
     </div>
 
-    <div class="console" aria-label="Example of an access request">
-      <p class="console-cap">Interactive example</p>
-      <div class="request" id="request">
-        <p class="request-title">Access request from a new location</p>
-        <dl>
-          <div><dt>Machine</dt><dd>Production line controller, Windows XP</dd></div>
-          <div><dt>From</dt><dd>Graz, Austria</dd></div>
-          <div><dt>Network</dt><dd>Mobile network, not seen before</dd></div>
-        </dl>
-        <p class="request-actions">
-          <button type="button" data-decision="approve">Approve</button>
-          <button type="button" data-decision="refuse" class="quiet">Refuse</button>
-        </p>
-        <p class="request-result" role="status" hidden></p>
-      </div>
-      <ul class="fleet">
-        <li><span>Pneumatic tube controller</span><span class="os">Debian 6</span><span class="state on">Online</span></li>
-        <li><span>Production line controller</span><span class="os">Windows XP</span><span class="state on" id="line4">Online</span></li>
-        <li><span>Laboratory PC</span><span class="os">Windows 7</span><span class="state off">Offline</span></li>
-      </ul>
-    </div>
+    <figure class="hero-shot"><a href="/img/session.webp"><img src="/img/session.webp" width="1600" height="1107" fetchpriority="high" alt="Remote session in a web browser: the control screen of a machine with a toolbar and an Encrypted label"></a><figcaption>A remote session in the web browser, with example data</figcaption></figure>
   </div>
 </section>
 
@@ -79,8 +60,17 @@
 
 <section id="compare">
   <div class="wrap">
-    <h2>Support for older operating systems</h2>
-    <p class="intro">Remote access vendors regularly end support for older systems. TeamViewer ended support for Windows 7 and 8.1 in April 2025, and in October 2026 began phasing out the last versions that run on Windows XP.</p>
+    <h2>The equipment keeps working, remote access does not</h2>
+    <p class="intro">Industrial equipment stays in service for decades. Remote access vendors end support for its operating systems much earlier.</p>
+    <ol class="timeline">
+      <li><strong>April 2019</strong>TeamViewer ends support for Windows XP</li>
+      <li><strong>April 2024</strong>AnyDesk refuses connections from its older versions</li>
+      <li><strong>April 2025</strong>TeamViewer ends support for Windows 7 and 8.1</li>
+      <li class="now"><strong>October 2026</strong>TeamViewer starts phasing out the last versions that run on Windows XP</li>
+    </ol>
+
+    <h2 class="next">Popular remote tools do not cover every system</h2>
+    <p class="intro">Can the current tools still run on your systems?</p>
     <table class="matrix">
       <thead><tr><th scope="col">Operating system</th><th scope="col">TeamViewer</th><th scope="col">AnyDesk</th><th scope="col">RustDesk</th><th scope="col" class="own">Legacy IoT Control</th></tr></thead>
       <tbody>
@@ -88,32 +78,31 @@
         <tr><th scope="row">Windows 7 and 8.1</th><td data-l="TeamViewer" class="part">Outdated version only</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="part">Custom build only</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
         <tr><th scope="row">Debian 6 <small>Linux, 32-bit, released 2011</small></th><td data-l="TeamViewer" class="no">No</td><td data-l="AnyDesk" class="no">No</td><td data-l="RustDesk" class="no">No</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
         <tr><th scope="row">Debian 8 <small>Linux, 64-bit, released 2015</small></th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="part">Outdated version only</td><td data-l="RustDesk" class="part">Outdated version only</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
+        <tr><th scope="row">Debian 12 <small>Linux, 64-bit, released 2023</small></th><td data-l="TeamViewer" class="yes">Yes</td><td data-l="AnyDesk" class="yes">Yes</td><td data-l="RustDesk" class="yes">Yes</td><td data-l="Legacy IoT Control" class="yes own">Yes</td></tr>
       </tbody>
     </table>
+    <p class="point">None of the three runs on Debian 6. A mixed fleet would need several tools, each with its own gaps.</p>
     <p class="source">Checked in December 2026 against vendor documentation (<a href="https://www.teamviewer.com/en-us/global/support/knowledge-base/teamviewer-classic/installation/supported-operating-systems-for-teamviewer-classic/" rel="noopener">TeamViewer</a>, <a href="https://support.anydesk.com/docs/supported-operating-systems" rel="noopener">AnyDesk</a>) and, for Linux, by our own compatibility checks. "Outdated version only" means an older release that no longer receives security updates. For current operating systems, standard tools remain a good choice.</p>
   </div>
 </section>
 
 <section id="how" class="tint">
   <div class="wrap">
-    <h2>How it works</h2>
-    <p class="intro">The connection works in the reverse direction. Each machine opens an outgoing connection to our platform, and the technician joins the session there. Your machines never have to accept connections from the internet, so no open ports, port forwarding or VPN are needed.</p>
-    <ol class="path">
-      <li><span class="path-where">At your site</span><h3>Machine</h3><p>Opens an outgoing connection to the platform. The firewall stays closed for incoming connections, and the control software is not changed.</p></li>
-      <li class="gate"><span class="path-where">Hosted in the EU</span><h3>Access platform</h3><p>Checks every connection, blocks unknown locations until they are approved, and logs each session.</p></li>
-      <li><span class="path-where">At the service desk</span><h3>Technician</h3><p>Works in a web browser on a computer, tablet or phone, with screen control and file transfer.</p></li>
-    </ol>
-
-    <h3 class="adds">Compared with ordinary VNC</h3>
-    <table class="versus">
-      <thead><tr><td></td><th scope="col">Ordinary VNC</th><th scope="col" class="own">Legacy IoT Control</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Connection</th><td data-l="Ordinary VNC">The machine waits for incoming connections</td><td data-l="Legacy IoT Control" class="own">The machine connects out to the platform</td></tr>
-        <tr><th scope="row">Firewall</th><td data-l="Ordinary VNC">Open port, port forwarding or VPN</td><td data-l="Legacy IoT Control" class="own">No incoming ports</td></tr>
-        <tr><th scope="row">Access control</th><td data-l="Ordinary VNC">Usually one shared password</td><td data-l="Legacy IoT Control" class="own">Approval of new locations and an ID for each machine</td></tr>
-        <tr><th scope="row">Session log</th><td data-l="Ordinary VNC">No central log</td><td data-l="Legacy IoT Control" class="own">Who, when, from where and for how long</td></tr>
-      </tbody>
-    </table>
+    <h2>No incoming connections from the internet</h2>
+    <p class="intro">Legacy IoT Control works in the reverse direction. Each machine opens an outgoing connection to our platform, hosted in the EU, and the technician joins the session there.</p>
+    <div class="ways">
+      <div class="way">
+        <h3>Ordinary VNC</h3>
+        <ol class="flow in"><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span>Internet</span></li><li class="warn"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M13 4h3a2 2 0 0 1 2 2v14"></path><path d="M2 20h3"></path><path d="M13 20h9"></path><path d="M10 12v.01"></path><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z"></path></svg><span>Opened firewall</span></li><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg><span>Machine</span></li></ol>
+        <ul><li>The machine waits for incoming connections</li><li>Needs an open port, port forwarding or a VPN</li><li>Often one shared password and no central log</li></ul>
+      </div>
+      <div class="way ours">
+        <h3>Legacy IoT Control</h3>
+        <ol class="flow meet"><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"></path><path d="M10 19v-3.96 3.15"></path><path d="M7 19h5"></path><rect width="6" height="10" x="16" y="12" rx="2"></rect></svg><span>Technician</span></li><li class="warn"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg><span>Our platform</span></li><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg><span>Machine</span></li></ol>
+        <ul><li>The machine connects out to the platform</li><li>The firewall stays closed to the internet</li><li>New locations need approval, and every session is logged</li></ul>
+      </div>
+    </div>
+    <p class="point">No new hardware, and no change to your control software.</p>
 
     <h3 class="adds">Security features</h3>
     <div class="answers">
@@ -127,19 +116,45 @@
 
 <section id="interface">
   <div class="wrap">
-    <h2>Interface</h2>
+    <h2>One place to see and reach every machine</h2>
     <p class="intro">The platform runs in a web browser on a computer, tablet or phone.</p>
     <div class="shots">
       <figure class="big"><a href="/img/machines.webp"><img src="/img/machines.webp" width="1600" height="990" loading="lazy" alt="List of machines grouped in folders for banks, hospitals and production, with online, offline and in-session status"></a><figcaption>All machines with their status and active sessions</figcaption></figure>
       <figure class="small"><a href="/img/phone.webp"><img src="/img/phone.webp" width="780" height="1280" loading="lazy" alt="The machine list on a phone with Connect buttons"></a><figcaption>The same list on a phone</figcaption></figure>
-      <figure class="big"><a href="/img/session.webp"><img src="/img/session.webp" width="1600" height="1107" loading="lazy" alt="A remote session with a control screen in the web browser"></a><figcaption>Remote session in the browser</figcaption></figure>
-      <figure class="small"><a href="/img/approval.webp"><img src="/img/approval.webp" width="860" height="412" loading="lazy" alt="Access request from a new location with Approve and Deny buttons"></a><figcaption>Approving a connection from a new location</figcaption></figure>
+      <figure class="big"><a href="/img/log.webp"><img src="/img/log.webp" width="1600" height="456" loading="lazy" alt="Session log: a blocked connection, opened and closed sessions and a file transfer, each with time, machine, location and technician"></a><figcaption>Session log: who, when, from where and what was transferred</figcaption></figure>
+      <div class="small stack">
+        <figure><a href="/img/approval.webp"><img src="/img/approval.webp" width="860" height="412" loading="lazy" alt="Access request from a new location with Approve and Deny buttons"></a><figcaption>Approving a connection from a new location</figcaption></figure>
+        <figure><a href="/img/protected.webp"><img src="/img/protected.webp" width="896" height="296" loading="lazy" alt="Connection summary: protected, all steps encrypted, computer verified"></a><figcaption>Security status of a connection</figcaption></figure>
+      </div>
     </div>
     <p class="source">Screenshots of the platform with example data.</p>
   </div>
 </section>
 
+<section id="options" class="tint">
+  <div class="wrap">
+    <h2>Protect now, replace on your own schedule</h2>
+    <div class="options">
+      <div><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg><h3>Leave as is</h3><ul><li>Fewer tools connect every year</li><li>More service trips to the site</li><li>No record of who had access</li></ul></div>
+      <div><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></svg><h3>Replace all at once</h3><ul><li>Removes the outdated systems</li><li>High cost in one step</li><li>Interrupts every site</li></ul></div>
+      <div class="best"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg><h3>Control now, replace by plan</h3><ul><li>Every machine visible and under control</li><li>Cost spread over regular budgets</li><li>The most important machines replaced first</li></ul></div>
+    </div>
+    <p class="point">Secure remote access does not replace modernization. It gives you time to plan it.</p>
+  </div>
+</section>
+
 <section>
+  <div class="wrap">
+    <h2>Who it is for</h2>
+    <div class="who-for">
+      <div><h3>Equipment manufacturers</h3><p>Support the older generations your customers still use, next to your current products.</p></div>
+      <div><h3>Service partners</h3><p>Maintain equipment at many customer sites from one place.</p></div>
+      <div><h3>Operators</h3><p>Control which suppliers can access your equipment, and see what was done.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="after">
   <div class="wrap split">
     <div>
       <h2>Typical equipment</h2>

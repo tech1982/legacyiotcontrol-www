@@ -1,36 +1,4 @@
-// Legacy IoT Control: the access request example and the contact form.
-
-// ---- example in the hero ----
-const request = document.getElementById('request');
-if (request) {
-  const actions = request.querySelector('.request-actions');
-  const result = request.querySelector('.request-result');
-  const machine = document.getElementById('line4');
-  const RESULTS = {
-    approve: ['Access approved. The decision is recorded in the log.', 'In session', 'state busy'],
-    refuse: ['Access refused. The attempt is recorded in the log.', 'Online', 'state on'],
-  };
-  const show = (text, state, cls) => {
-    machine.textContent = state;
-    machine.className = cls;
-    actions.hidden = Boolean(text);
-    result.hidden = !text;
-    result.textContent = text;
-  };
-  actions.addEventListener('click', (e) => {
-    const choice = RESULTS[e.target.dataset.decision];
-    if (!choice) return;
-    show(...choice);
-    const again = document.createElement('button');
-    again.type = 'button';
-    again.textContent = 'Reset example';
-    again.addEventListener('click', () => {
-      show('', 'Online', 'state on');
-      actions.querySelector('button').focus();
-    });
-    result.append(' ', again);
-  });
-}
+// Legacy IoT Control: the contact form.
 
 // ---- contact form ----
 const form = document.getElementById('contactForm');
