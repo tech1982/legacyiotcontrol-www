@@ -1,6 +1,6 @@
 # legacyiotcontrol-www
 
-Website of Legacy IoT Control: secure remote access for industrial machines that standard remote
+Website of UniVNC Guard: secure remote access for industrial machines that standard remote
 access tools are leaving behind. Plain HTML, CSS and JavaScript, no build step.
 
 ## Layout

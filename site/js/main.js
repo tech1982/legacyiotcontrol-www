@@ -1,4 +1,4 @@
-// Legacy IoT Control: the contact form.
+// UniVNC Guard: the contact form.
 
 // ---- contact form ----
 const form = document.getElementById('contactForm');

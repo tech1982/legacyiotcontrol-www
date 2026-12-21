@@ -74,7 +74,7 @@ export async function onRequestPost({ request, env }) {
         from: env.CONTACT_FROM,
         to: [env.CONTACT_EMAIL],
         reply_to: email,
-        subject: `Legacy IoT Control: message from ${name}${company ? `, ${company}` : ''}`.slice(0, 200),
+        subject: `UniVNC Guard: message from ${name}${company ? `, ${company}` : ''}`.slice(0, 200),
         text: [`Name: ${name}`, `E-mail: ${email}`, `Company: ${company || 'not stated'}`, `Machines: ${fleet}`, '', message].join('\n'),
       }),
     });
